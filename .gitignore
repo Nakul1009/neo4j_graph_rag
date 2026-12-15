@@ -1,0 +1,8 @@
+venv/
+neo4j_data/
+neo4j_plugins/
+__pycache__/
+*.pyc
+.env
+dpdp_100_faqs.txt
+dpdp_faq_checkpoint.json

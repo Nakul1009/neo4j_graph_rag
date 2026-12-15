@@ -1,0 +1,100 @@
+What is the Digital Personal Data Protection (DPDP) Act, 2023?
+Who does the DPDP Act protect?
+Does the DPDP Act apply to offline paper records?
+Does the DPDP Act apply to foreign companies outside India?
+What counts as personal data under the DPDP Act?
+What does processing of personal data mean?
+Does the DPDP Act apply to personal data used for household or personal purposes?
+Are publicly available personal details covered under the DPDP Act?
+What is the main goal of the DPDP Act for everyday citizens?
+When does an organization need to comply with the DPDP Act?
+Who is a Data Principal under the DPDP Act?
+Who is a Data Fiduciary?
+Who is a Data Processor?
+Who is legally responsible for data protection—the Data Fiduciary or the Data Processor?
+Can a Data Fiduciary hire a third-party Data Processor?
+What contract rule applies when a company hires a Data Processor?
+Who represents a child or a person with a disability as a Data Principal?
+What is a Consent Manager?
+What is a Data Protection Officer (DPO)?
+What is the Data Protection Board of India?
+What must a company tell you before asking for your consent?
+In what languages must a privacy notice be made available?
+What makes user consent valid under the DPDP Act?
+Can a website use pre-ticked checkboxes to take your consent?
+Can a company force you to consent to unrelated data collection just to use its app?
+What does purpose limitation mean for your consent?
+What happens if a company wants to use your data for a new purpose later?
+Who has to prove that valid consent was given if a dispute arises?
+What if a user gave consent before the DPDP Act came into force?
+Should consent requests be written in plain language instead of complex legal jargon?
+Can you withdraw your consent after giving it?
+How easy must it be to withdraw consent compared to giving it?
+What happens to your personal data after you withdraw consent?
+Does withdrawing consent cancel actions that happened legally before withdrawal?
+What happens if you withdraw consent for an essential service?
+How does a Consent Manager help everyday users?
+Must a Consent Manager be registered with the Data Protection Board?
+Is a Consent Manager accountable to the user (Data Principal)?
+Can you review and revoke permissions through a Consent Manager dashboard?
+Must a Consent Manager avoid conflicts of interest with Data Fiduciaries?
+Can a company ever process your personal data without asking for explicit consent?
+What is voluntary sharing of data under legitimate uses?
+Can the government process your personal data without consent to deliver subsidies or benefits?
+Can personal data be processed without consent during a medical emergency?
+Can personal data be used without consent during an epidemic or public health threat?
+Can personal data be processed without consent during a disaster or breakdown of public order?
+Can an employer process employee data without separate consent for workplace purposes?
+Can personal data be processed without consent to comply with a court judgment or legal order?
+Does legitimate use allow companies to sell your data to advertisers without consent?
+Even under legitimate uses, must organizations still protect your data from leaks?
+What security duty does every Data Fiduciary have toward stored personal data?
+What must a Data Fiduciary do if a personal data breach happens?
+Who must be notified when a personal data breach occurs?
+How long can a company keep your personal data?
+When must a Data Fiduciary erase your personal data?
+Must a Data Fiduciary ensure the personal data it uses is accurate and complete?
+Must a Data Fiduciary publish contact details of someone who can answer privacy questions?
+How must a Data Fiduciary handle user grievances and complaints?
+Must a Data Fiduciary ensure its Data Processors also erase data when retention ends?
+Can a Data Fiduciary escape responsibility if a third-party vendor causes a data breach?
+What is a Significant Data Fiduciary (SDF)?
+How does the government decide which companies are Significant Data Fiduciaries?
+Must a Significant Data Fiduciary appoint a Data Protection Officer (DPO)?
+Where must the Data Protection Officer of a Significant Data Fiduciary be based?
+Whom does the Data Protection Officer report to inside the company?
+Must a Significant Data Fiduciary hire an Independent Data Auditor?
+What does an Independent Data Auditor check?
+What is a Data Protection Impact Assessment (DPIA)?
+How often must a Significant Data Fiduciary conduct audits and impact assessments?
+Are large social media platforms and banks likely to be classified as Significant Data Fiduciaries?
+Who is considered a child under the DPDP Act?
+What must a company obtain before processing a child's personal data?
+How must a platform verify parental consent for a child?
+Is behavioral tracking or targeted advertising aimed at children allowed under the DPDP Act?
+Can platforms process children's data in ways that harm a child's well-being?
+Do verifiable consent rules also apply to persons with disabilities who have a lawful guardian?
+Can the government relax age-gating rules for platforms proven safe for children?
+Are healthcare or educational services exempted from certain child-tracking restrictions?
+Can a gaming or social media app profile a teenager for targeted ads?
+What happens if a company processes children's data without verifiable parental consent?
+What is the Right to Access Information under the DPDP Act?
+Can you ask a company for a list of third parties with whom it shared your data?
+What is the Right to Correction and Updating of personal data?
+What is the Right to Erasure (Right to be Forgotten)?
+When can a company refuse your request to erase your personal data?
+What is the Right to Grievance Redressal?
+Must you complain to the company first before approaching the Data Protection Board?
+What is the Right to Nominate under the DPDP Act?
+What duties do Data Principals have under the DPDP Act?
+Can a user be penalized for filing false or frivolous complaints under the DPDP Act?
+Can Indian companies transfer personal data to servers outside India?
+How does the government restrict cross-border data transfers to specific countries?
+Are startups notified by the government eligible for relaxed compliance rules?
+When is personal data processing exempt for preventing or investigating criminal offenses?
+Can government agencies be exempted from DPDP rules in the interest of national security?
+Is data processed solely for research, archiving, or statistical purposes exempt from the Act?
+What is the main role of the Data Protection Board of India?
+How does the Data Protection Board conduct hearings and resolve complaints?
+What is the maximum financial penalty for failing to maintain reasonable security safeguards?
+What is the maximum financial penalty for violating rules protecting children's personal data?
