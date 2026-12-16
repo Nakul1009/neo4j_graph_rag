@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_USER     = "yourdockerhubuser"
+        DOCKER_USER     = "<your-dockerhub-username>"
         IMAGE_NAME      = "${DOCKER_USER}/neo4j-graphrag-app"
         IMAGE_TAG       = "${env.BUILD_NUMBER}"
         CONTAINER_NAME  = "graphrag-app-prod"
