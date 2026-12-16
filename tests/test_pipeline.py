@@ -30,3 +30,8 @@ def test_one_liner_sanitizer():
 
 def test_hybrid_retrieval_query_present():
     assert "MATCH" in HYBRID_RETRIEVAL_QUERY
+
+
+def test_dpdp_questions_no_duplicates():
+    questions = load_questions("dpdp_questions.txt")
+    assert len(questions) == len(set(questions))
