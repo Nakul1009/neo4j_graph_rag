@@ -35,3 +35,8 @@ def test_hybrid_retrieval_query_present():
 def test_dpdp_questions_no_duplicates():
     questions = load_questions("dpdp_questions.txt")
     assert len(questions) == len(set(questions))
+
+
+def test_dpdp_questions_no_duplicates():
+    questions = load_questions("dpdp_questions.txt")
+    assert len(questions) == len(set(questions))
